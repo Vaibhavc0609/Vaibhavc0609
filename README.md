@@ -36,6 +36,11 @@ I am a CSE student at SRM IST Ghaziabad looking for a software developer interns
 ## 🆕 Latest Repositories
 
 <!--repos-->
+* [BODY-LAB-3D](https://github.com/Vaibhavc0609/BODY-LAB-3D): Interactive 3D Human Body Atlas in WebGL built with React, Three.js, and React Three Fiber — featuring scroll-driven camera choreography, Male/Female morphology, multi-planar CT slicing, and interactive organ dismantling. Live: https://body-lab-3d.netlify.app
+* [CHATBOT-MARUTI-trial-](https://github.com/Vaibhavc0609/CHATBOT-MARUTI-trial-)
+* [ROUTE-FUEL](https://github.com/Vaibhavc0609/ROUTE-FUEL): Plan road trips across India that actually account for your fuel — petrol, diesel, CNG, or EV. Built during my internship.
+* [CHAWLA-RESTAURANT](https://github.com/Vaibhavc0609/CHAWLA-RESTAURANT)
+* [Portfolio-Website-for-my-Cousin-](https://github.com/Vaibhavc0609/Portfolio-Website-for-my-Cousin-): This project is a personal profile website I designed and developed for my cousin brother to help him build a strong digital presence online. The website reflects both his professional journey and his personality through a clean, modern, and user-friendly interface.
 <!--/repos-->
 
 ## 📊 GitHub Activity
