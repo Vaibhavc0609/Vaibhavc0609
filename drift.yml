@@ -1,0 +1,32 @@
+name: drift car
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  drive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Manaiakalani/gitaway-driver
+          ref: 553b32bd0a309bf791597af61722336a857b318f
+          path: tool
+          persist-credentials: false
+      - run: |
+          pip install Pillow==11.3.0
+          cd tool
+          python3 drive.py --profile Vaibhavc0609 --out /tmp/car/profile
+          cp /tmp/car/profile.webp ../drift-car.webp
+      - env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add drift-car.webp
+          git diff --cached --quiet || (git commit -m "Update drift car" && git push "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:${GITHUB_REF_NAME})
