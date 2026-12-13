@@ -27,10 +27,9 @@ I am a CSE student at SRM IST Ghaziabad looking for a software developer interns
 
 ![Road](road.svg)
 
-## 🏁 Projects
 
 ![Projects](projects.svg)
-
+ 
 [ROUTE-FUEL code](https://github.com/Vaibhavc0609/ROUTE-FUEL) | [BODY-LAB-3D code](https://github.com/Vaibhavc0609/BODY-LAB-3D)
 
 ## 🆕 Latest Repositories
