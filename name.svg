@@ -1,1 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" font-family="monospace"><defs><filter id="bgf" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="30"/></filter><clipPath id="bgc"><rect width="400" height="300" rx="14"/></clipPath></defs><g clip-path="url(#bgc)"><rect width="400" height="300" fill="#0d1117"/><g filter="url(#bgf)" opacity="0.6"><circle cx="72" cy="95" r="145" fill="#1f6feb"/><circle cx="208" cy="202" r="145" fill="#8957e5"/><circle cx="336" cy="190" r="145" fill="#1b9aaa"/></g><circle cx="14" cy="315" r="11" fill="#58a6ff" opacity="0.45"><animate attributeName="cy" values="315;-15" dur="7.3s" begin="-3.0s" repeatCount="indefinite"/></circle><circle cx="43" cy="315" r="7" fill="#58a6ff" opacity="0.45"><animate attributeName="cy" values="315;-15" dur="8.4s" begin="-2.3s" repeatCount="indefinite"/></circle><circle cx="71" cy="315" r="10" fill="#58a6ff" opacity="0.45"><animate attributeName="cy" values="315;-15" dur="6.5s" begin="-0.2s" repeatCount="indefinite"/></circle><circle cx="100" cy="315" r="4" fill="#58a6ff" opacity="0.45"><animate attributeName="cy" values="315;-15" dur="8.2s" begin="-4.6s" repeatCount="indefinite"/></circle><circle cx="129" cy="315" r="7" fill="#58a6ff" opacity="0.45"><animate attributeName="cy" values="315;-15" dur="9.5s" begin="-1.6s" repeatCount="indefinite"/></circle><circle cx="157" cy="315" r="9" fill="#58a6ff" opacity="0.45"><animate attributeName="cy" values="315;-15" dur="9.0s" begin="-0.6s" repeatCount="indefinite"/></circle><circle cx="186" cy="315" r="4" fill="#58a6ff" opacity="0.45"><animate attributeName="cy" values="315;-15" dur="6.2s" begin="-0.2s" repeatCount="indefinite"/></circle><circle cx="214" cy="315" r="7" fill="#58a6ff" opacity="0.45"><animate attributeName="cy" values="315;-15" dur="10.7s" begin="-2.3s" repeatCount="indefinite"/></circle><circle cx="243" cy="315" r="7" fill="#58a6ff" opacity="0.45"><animate attributeName="cy" values="315;-15" dur="10.8s" begin="-4.4s" repeatCount="indefinite"/></circle><circle cx="271" cy="315" r="7" fill="#58a6ff" opacity="0.45"><animate attributeName="cy" values="315;-15" dur="9.8s" begin="-5.6s" repeatCount="indefinite"/></circle><circle cx="300" cy="315" r="11" fill="#58a6ff" opacity="0.45"><animate attributeName="cy" values="315;-15" dur="7.7s" begin="-4.1s" repeatCount="indefinite"/></circle><circle cx="329" cy="315" r="10" fill="#58a6ff" opacity="0.45"><animate attributeName="cy" values="315;-15" dur="10.8s" begin="-5.6s" repeatCount="indefinite"/></circle><circle cx="357" cy="315" r="5" fill="#58a6ff" opacity="0.45"><animate attributeName="cy" values="315;-15" dur="10.2s" begin="-3.3s" repeatCount="indefinite"/></circle><circle cx="386" cy="315" r="8" fill="#58a6ff" opacity="0.45"><animate attributeName="cy" values="315;-15" dur="6.9s" begin="-6.0s" repeatCount="indefinite"/></circle></g><text x="200" y="160" text-anchor="middle" font-size="62" font-weight="bold" fill="none" stroke="#58a6ff" stroke-width="2" stroke-dasharray="300">VAIBHAV<animate attributeName="stroke-dashoffset" values="300;0;0" dur="5s" repeatCount="indefinite"/><animate attributeName="fill" values="transparent;transparent;#58a6ff" dur="5s" repeatCount="indefinite"/></text><text x="200" y="205" text-anchor="middle" font-size="18" fill="#8b949e">build . drive . repeat</text></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="400" height="300"
+     viewBox="0 0 400 300"
+     font-family="monospace">
+
+  <defs>
+    <clipPath id="bgc">
+      <rect width="400" height="300" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- FULL BLACK BACKGROUND -->
+  <g clip-path="url(#bgc)">
+    <rect width="400" height="300" fill="#000000"/>
+  </g>
+
+  <!-- ANIMATED NAME -->
+  <text x="200" y="160"
+        text-anchor="middle"
+        font-size="62"
+        font-weight="bold"
+        fill="none"
+        stroke="#58a6ff"
+        stroke-width="2"
+        stroke-dasharray="300">
+
+    VAIBHAV
+
+    <animate attributeName="stroke-dashoffset"
+             values="300;0;0"
+             dur="5s"
+             repeatCount="indefinite"/>
+
+    <animate attributeName="fill"
+             values="transparent;transparent;#58a6ff"
+             dur="5s"
+             repeatCount="indefinite"/>
+  </text>
+
+  <!-- SUBTITLE -->
+  <text x="200" y="205"
+        text-anchor="middle"
+        font-size="18"
+        fill="#8b949e">
+    build . drive . repeat
+  </text>
+
+</svg>
